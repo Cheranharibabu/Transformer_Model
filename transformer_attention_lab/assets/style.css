@@ -1,0 +1,95 @@
+/* Minimal Dark-Blue & White Theme for TAIL */
+:root {
+    --tail-navy: #0B132B;
+    --tail-slate-blue: #1C2541;
+    --tail-steel: #3A506B;
+    --tail-accent: #2563EB;
+    --tail-soft-blue: #EFF6FF;
+    --tail-white: #FFFFFF;
+    --tail-bg: #F8FAFC;
+    --tail-border: #E2E8F0;
+    --tail-text: #0F172A;
+    --tail-muted: #475569;
+}
+
+.tail-hero {
+    background: linear-gradient(135deg, #0B132B 0%, #1C2541 65%, #3A506B 100%);
+    color: #FFFFFF;
+    padding: 1.75rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    border: 1px solid #1E293B;
+}
+
+.tail-hero h1, .tail-hero h2, .tail-hero p {
+    color: #FFFFFF !important;
+    margin: 0;
+}
+
+.tail-hero p {
+    opacity: 0.92;
+    margin-top: 0.45rem;
+    font-size: 0.98rem;
+}
+
+.tail-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #1C2541;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.85rem;
+    color: #0F172A;
+}
+
+.tail-card-accent {
+    background-color: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    border-left: 4px solid #2563EB;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.85rem;
+    color: #0F172A;
+}
+
+.tail-badge {
+    display: inline-block;
+    background-color: #1C2541;
+    color: #FFFFFF;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.22rem 0.65rem;
+    border-radius: 999px;
+    margin-right: 0.35rem;
+    margin-bottom: 0.35rem;
+}
+
+.tail-badge-soft {
+    display: inline-block;
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.22rem 0.65rem;
+    border-radius: 999px;
+    margin-right: 0.35rem;
+    margin-bottom: 0.35rem;
+}
+
+.tail-token-pill {
+    display: inline-block;
+    padding: 0.25rem 0.55rem;
+    margin: 0.2rem;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 0.88rem;
+    border: 1px solid #CBD5E1;
+    background-color: #FFFFFF;
+    color: #0F172A;
+}
+
+.tail-token-special {
+    background-color: #1C2541;
+    color: #FFFFFF;
+    border-color: #0B132B;
+}
